@@ -9,3 +9,4 @@ Why: the ArtCraft launcher and people without administrator rights couldn't inst
 the other ArtCraft apps already install this way.
 How to change it back: choose "Everyone on this computer" in the installer, or pass `ALLUSERS=1` to
 `msiexec`.
+PR: #2887
